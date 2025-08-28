@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{8C52DF7D-D69D-4AC1-A93B-232B435D75F6}</ProjectGuid>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <Keyword>ManagedCProj</Keyword>
+    <RootNamespace>GURWProtection</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <PlatformToolset>v143</PlatformToolset>
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+  </PropertyGroup>
+  <PropertyGroup Label="Configuration" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <PlatformToolset>v143</PlatformToolset>
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="C:\Users\Алексей\Desktop\GURWProtection2\masm64.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <TargetExt>.dll</TargetExt>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <TargetExt>.dll</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies />
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;_USRDLL;GURWProtection_EXPORTS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <OptimizeReferences>true</OptimizeReferences>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <BaseAddress>0x130000000</BaseAddress>
+      <RandomizedBaseAddress>false</RandomizedBaseAddress>
+      <FixedBaseAddress>true</FixedBaseAddress>
+      <AdditionalDependencies>kernel32.lib;Winmm.lib;user32.lib;gdi32.lib;winspool.lib;comdlg32.lib;advapi32.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;odbc32.lib;odbccp32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </Link>
+    <PreBuildEvent>
+      <Command>
+      </Command>
+    </PreBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AccurasyFix.h" />
+    <ClInclude Include="AnimusSystem.h" />
+    <ClInclude Include="ArchonSystem.h" />
+    <ClInclude Include="AspdFix.h" />
+    <ClInclude Include="AuthoritySystem.h" />
+    <ClInclude Include="CharCreation.h" />
+    <ClInclude Include="ChatHelper.h" />
+    <ClInclude Include="ChatSystem.h" />
+    <ClInclude Include="ConsoleSystem.h" />
+    <ClInclude Include="CRecordData.h" />
+    <ClInclude Include="DefenceSystem.h" />
+    <ClInclude Include="ElementsFix.h" />
+    <ClInclude Include="EnchantSystem.h" />
+    <ClInclude Include="export.h" />
+    <ClInclude Include="Export\AITimer.h" />
+    <ClInclude Include="Export\Alpha.h" />
+    <ClInclude Include="Export\AniCamera.h" />
+    <ClInclude Include="Export\Animus.h" />
+    <ClInclude Include="Export\BattleTournamentInfo.h" />
+    <ClInclude Include="Export\Bsp.h" />
+    <ClInclude Include="Export\Character.h" />
+    <ClInclude Include="Export\CMonsterSPGroupTable.h" />
+    <ClInclude Include="Export\CNetworkEX.h" />
+    <ClInclude Include="Export\CNotifyNotifyRaceLeaderSownerUTaxrate.h" />
+    <ClInclude Include="Export\ConnNumPHMgr.h" />
+    <ClInclude Include="Export\CouponInfo.h" />
+    <ClInclude Include="Export\CRFNewDatabase.h" />
+    <ClInclude Include="Export\DarkHole.h" />
+    <ClInclude Include="Export\DummyPosTable.h" />
+    <ClInclude Include="Export\ElectProcessor.h" />
+    <ClInclude Include="Export\Entity.h" />
+    <ClInclude Include="Export\EquipItemSFAgent.h" />
+    <ClInclude Include="Export\EventLootTable.h" />
+    <ClInclude Include="Export\ExtDummy.h" />
+    <ClInclude Include="Export\GameObject.h" />
+    <ClInclude Include="Export\GlobalStaticData.h" />
+    <ClInclude Include="Export\Guild.h" />
+    <ClInclude Include="Export\GuildCreateEventInfo.h" />
+    <ClInclude Include="Export\HolyScheduleData.h" />
+    <ClInclude Include="Export\HolyStoneSaveData.h" />
+    <ClInclude Include="Export\HolyStoneSystem.h" />
+    <ClInclude Include="Export\Incoming.h" />
+    <ClInclude Include="Export\IndexBuffer.h" />
+    <ClInclude Include="Export\IndexList.h" />
+    <ClInclude Include="Export\ItemBox.h" />
+    <ClInclude Include="Export\ItemCombineMgr.h" />
+    <ClInclude Include="Export\ItemLootTable.h" />
+    <ClInclude Include="Export\ItemUpgradeTable.h" />
+    <ClInclude Include="Export\Level.h" />
+    <ClInclude Include="Export\LogFile.h" />
+    <ClInclude Include="Export\LootSystem.h" />
+    <ClInclude Include="Export\LuaCommand.h" />
+    <ClInclude Include="Export\MainThread.h" />
+    <ClInclude Include="Export\MapData.h" />
+    <ClInclude Include="Export\MergeFile.h" />
+    <ClInclude Include="Export\MiningTicket.h" />
+    <ClInclude Include="Export\Monster.h" />
+    <ClInclude Include="Export\MsgData.h" />
+    <ClInclude Include="Export\MsgProcess.h" />
+    <ClInclude Include="Export\MyClassUtil.h" />
+    <ClInclude Include="Export\MyNetWorking.h" />
+    <ClInclude Include="Export\MyTimer.h" />
+    <ClInclude Include="Export\MyUtil.h" />
+    <ClInclude Include="Export\NetCriticalSection.h" />
+    <ClInclude Include="Export\netprocess.h" />
+    <ClInclude Include="Export\NetProcessc.h" />
+    <ClInclude Include="Export\netsocket.h" />
+    <ClInclude Include="Export\NetSocketc.h" />
+    <ClInclude Include="Export\netutil.h" />
+    <ClInclude Include="Export\NetWorking.h" />
+    <ClInclude Include="Export\NetWorkingc.h" />
+    <ClInclude Include="Export\OreCuttingTable.h" />
+    <ClInclude Include="Export\ParkingUnit.h" />
+    <ClInclude Include="Export\Particle.h" />
+    <ClInclude Include="Export\PartyPlayer.h" />
+    <ClInclude Include="Export\PathFinder.h" />
+    <ClInclude Include="Export\PathMgr.h" />
+    <ClInclude Include="Export\PlayerDB.h" />
+    <ClInclude Include="Export\PostStorage.h" />
+    <ClInclude Include="Export\PotionParam.h" />
+    <ClInclude Include="Export\PvpPointLimiter.h" />
+    <ClInclude Include="Export\QuestMgr.h" />
+    <ClInclude Include="Export\RadarItemMgr.h" />
+    <ClInclude Include="Export\RealMoveRequestDelayChecker.h" />
+    <ClInclude Include="Export\RecordData.h" />
+    <ClInclude Include="Export\RFEventBase.h" />
+    <ClInclude Include="Export\RFWorldDatabase.h" />
+    <ClInclude Include="Export\SetItemEffect.h" />
+    <ClInclude Include="Export\SkyBox.h" />
+    <ClInclude Include="Export\Structure.h" />
+    <ClInclude Include="Export\TimeLimitMgr.h" />
+    <ClInclude Include="Export\Timer.h" />
+    <ClInclude Include="Export\UserDB.h" />
+    <ClInclude Include="Export\VertexBuffer.h" />
+    <ClInclude Include="FlyHackFix.h" />
+    <ClInclude Include="GlobalStaticData.h" />
+    <ClInclude Include="GoldSystem.h" />
+    <ClInclude Include="GURWProtection.h" />
+    <ClInclude Include="LootSystem.h" />
+    <ClInclude Include="memory.h" />
+    <ClInclude Include="NPCBuffer.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="PremFix.h" />
+    <ClInclude Include="protect.h" />
+    <ClInclude Include="PvPCapSystem.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="rsa.h" />
+    <ClInclude Include="SetItemEffectFix.h" />
+    <ClInclude Include="Stdafx.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="Trade.h" />
+    <ClInclude Include="TrapTurret.h" />
+    <ClInclude Include="Vote.h" />
+    <ClInclude Include="_STORAGE_LIST.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AccurasyFix.cpp" />
+    <ClCompile Include="AnimusSystem.cpp" />
+    <ClCompile Include="ArchonSystem.cpp" />
+    <ClCompile Include="AspdFix.cpp" />
+    <ClCompile Include="AssemblyInfo.cpp" />
+    <ClCompile Include="AuthoritySystem.cpp" />
+    <ClCompile Include="CharCreation.cpp" />
+    <ClCompile Include="ChatHelper.cpp" />
+    <ClCompile Include="ChatSystem.cpp" />
+    <ClCompile Include="DefenceSystem.cpp" />
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="ElementsFix.cpp" />
+    <ClCompile Include="EnchantSystem.cpp" />
+    <ClCompile Include="FlyHackFix.cpp" />
+    <ClCompile Include="GoldSystem.cpp" />
+    <ClCompile Include="LootSystem.cpp" />
+    <ClCompile Include="memory.cpp" />
+    <ClCompile Include="NPCBuffer.cpp" />
+    <ClCompile Include="PremFix.cpp" />
+    <ClCompile Include="protect.cpp" />
+    <ClCompile Include="PvPCapSystem.cpp" />
+    <ClCompile Include="rsa.cpp" />
+    <ClCompile Include="SetItemEffect.cpp" />
+    <ClCompile Include="Stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="Trade.cpp" />
+    <ClCompile Include="TrapTurret.cpp" />
+    <ClCompile Include="Vote.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="app.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="app.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM_x64 Include="ArchonSystem.asm">
+      <FileType>Document</FileType>
+    </MASM_x64>
+    <MASM_x64 Include="DefenceAsm.asm" />
+    <MASM_x64 Include="Enchant.asm" />
+    <MASM_x64 Include="EnchantSave.asm" />
+    <MASM_x64 Include="HitRate.asm" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Windows.inc" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="C:\Users\Алексей\Desktop\GURWProtection2\masm64.targets" />
+  </ImportGroup>
+</Project>

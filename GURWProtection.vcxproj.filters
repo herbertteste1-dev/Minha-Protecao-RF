@@ -1,0 +1,562 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Memory">
+      <UniqueIdentifier>{778d53be-5a14-4544-8b06-769f8ca0c3ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules">
+      <UniqueIdentifier>{09607df7-9d61-46d0-88fe-3c55d1c92bca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection">
+      <UniqueIdentifier>{6bd995ab-6d36-4878-b334-d32325761f00}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other">
+      <UniqueIdentifier>{10a2fe4b-8c75-4248-9824-a701f937e568}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RFHeader">
+      <UniqueIdentifier>{dd3fa3bd-f634-46ca-80c5-f4f7301d5c40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\ArchonSystem">
+      <UniqueIdentifier>{2db1ba2c-ee2f-438d-a221-d1494166878d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\AnimusSystem">
+      <UniqueIdentifier>{1dbf2790-e47b-4ccf-974c-c102ae977c49}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Entry">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Modules\Protection\TradeFix">
+      <UniqueIdentifier>{f3f5fa74-26e3-4987-8adb-4c388a0ab12e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection\PremiumFix">
+      <UniqueIdentifier>{222e4569-d773-4c22-b149-007b5893e2b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection\TrapTurretFix">
+      <UniqueIdentifier>{424c4973-37b2-4a0c-b438-6789712b5c18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection\CharCreationFix">
+      <UniqueIdentifier>{0b44f033-301b-4f8e-8ee5-661a1df47a47}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection\AuthoritySystemFix">
+      <UniqueIdentifier>{9a2013bb-ea5c-425b-af82-56eb58e7da0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection\FlyHackFix">
+      <UniqueIdentifier>{8de77c38-244f-4797-9bda-6bc32352c144}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection\AspdFix">
+      <UniqueIdentifier>{af0a9157-af5b-45d7-9e2b-dfce520afe0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\ChatSystem">
+      <UniqueIdentifier>{989027a5-a258-446c-a086-6dcf7b0d3798}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\EnchantSystem">
+      <UniqueIdentifier>{2b74eca1-f0d8-4695-97f5-c7a84e87aba5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\DefenceSystem">
+      <UniqueIdentifier>{159a0a38-9f9b-4f45-8fbf-354e0ed63bf5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\EnchantSystem\EnchantAsm">
+      <UniqueIdentifier>{8d7c0016-6045-4c2c-bc49-a9d2ce6460e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\GoldSystem">
+      <UniqueIdentifier>{ba3a7734-ebe9-4cf9-b501-dbf504aa98c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\PvPCapSystem">
+      <UniqueIdentifier>{177baa45-6367-41a3-89a6-955398cb0583}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\ChatSystem\ChatHelper">
+      <UniqueIdentifier>{4031723a-a107-4c05-8e8a-14d46f846df7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\ConsoleSystem">
+      <UniqueIdentifier>{9a579ae1-cb72-48ec-872e-ed302689a32b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Protection">
+      <UniqueIdentifier>{5d0ac42a-9af0-447e-aa4c-c07551b41d2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\NPCBuffer">
+      <UniqueIdentifier>{1dbcadb2-1b39-4727-8e06-25de5f645777}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\Vote">
+      <UniqueIdentifier>{c1178b7e-5255-4c90-b693-4e04e5873e29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection\AccurasyFix">
+      <UniqueIdentifier>{dadc6f4f-95b7-49b2-b881-bbc4d9fdacf3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Other\LootSystem">
+      <UniqueIdentifier>{abdcb99b-4e6f-4969-9b7f-9c0a2e3e27c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection\ElementsFix">
+      <UniqueIdentifier>{153bfa33-971f-48b7-a845-4c2bc5ba9bc5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Modules\Protection\SetItemEffectFix">
+      <UniqueIdentifier>{d6db7a5b-d601-4868-84f9-f9de155e9fcf}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="GURWProtection.h">
+      <Filter>Entry</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Resource Files</Filter>
+    </ClInclude>
+    <ClInclude Include="memory.h">
+      <Filter>Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="export.h">
+      <Filter>Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\AITimer.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Alpha.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\AniCamera.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Animus.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\BattleTournamentInfo.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Bsp.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Character.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\CMonsterSPGroupTable.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\CNetworkEX.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\CNotifyNotifyRaceLeaderSownerUTaxrate.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\ConnNumPHMgr.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\CouponInfo.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\CRFNewDatabase.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\DarkHole.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\DummyPosTable.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\ElectProcessor.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Entity.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\EquipItemSFAgent.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\EventLootTable.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\ExtDummy.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\GameObject.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\GlobalStaticData.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Guild.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\GuildCreateEventInfo.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\HolyScheduleData.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\HolyStoneSaveData.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\HolyStoneSystem.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Incoming.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\IndexBuffer.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\IndexList.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\ItemBox.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\ItemCombineMgr.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\ItemLootTable.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\ItemUpgradeTable.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Level.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\LootSystem.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\LuaCommand.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MainThread.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MapData.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MergeFile.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MiningTicket.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Monster.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MsgData.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MsgProcess.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MyClassUtil.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MyNetWorking.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MyTimer.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\MyUtil.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\NetCriticalSection.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\netprocess.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\NetProcessc.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\netsocket.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\NetSocketc.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\netutil.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\NetWorking.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\NetWorkingc.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\OreCuttingTable.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\ParkingUnit.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Particle.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\PartyPlayer.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\PathFinder.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\PathMgr.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\PlayerDB.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\PostStorage.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\PotionParam.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\PvpPointLimiter.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\QuestMgr.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\RadarItemMgr.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\RealMoveRequestDelayChecker.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\RecordData.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\RFEventBase.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\RFWorldDatabase.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\SkyBox.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\TimeLimitMgr.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Timer.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\UserDB.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\VertexBuffer.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\Structure.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\LogFile.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="ArchonSystem.h">
+      <Filter>Modules\Other\ArchonSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="AuthoritySystem.h">
+      <Filter>Modules\Protection\AuthoritySystemFix</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimusSystem.h">
+      <Filter>Modules\Other\AnimusSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="Stdafx.h">
+      <Filter>Resource Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalStaticData.h">
+      <Filter>Entry</Filter>
+    </ClInclude>
+    <ClInclude Include="CRecordData.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="_STORAGE_LIST.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>Resource Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TrapTurret.h">
+      <Filter>Modules\Protection\TrapTurretFix</Filter>
+    </ClInclude>
+    <ClInclude Include="CharCreation.h">
+      <Filter>Modules\Protection\CharCreationFix</Filter>
+    </ClInclude>
+    <ClInclude Include="Trade.h">
+      <Filter>Modules\Protection\TradeFix</Filter>
+    </ClInclude>
+    <ClInclude Include="PremFix.h">
+      <Filter>Modules\Protection\PremiumFix</Filter>
+    </ClInclude>
+    <ClInclude Include="FlyHackFix.h">
+      <Filter>Modules\Protection\FlyHackFix</Filter>
+    </ClInclude>
+    <ClInclude Include="AspdFix.h">
+      <Filter>Modules\Protection\AspdFix</Filter>
+    </ClInclude>
+    <ClInclude Include="ChatSystem.h">
+      <Filter>Modules\Other\ChatSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="EnchantSystem.h">
+      <Filter>Modules\Other\EnchantSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="DefenceSystem.h">
+      <Filter>Modules\Other\DefenceSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="GoldSystem.h">
+      <Filter>Modules\Other\GoldSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="PvPCapSystem.h">
+      <Filter>Modules\Other\PvPCapSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="ChatHelper.h">
+      <Filter>Modules\Other\ChatSystem\ChatHelper</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsoleSystem.h">
+      <Filter>Modules\Other\ConsoleSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="protect.h">
+      <Filter>Protection</Filter>
+    </ClInclude>
+    <ClInclude Include="NPCBuffer.h">
+      <Filter>Modules\Other\NPCBuffer</Filter>
+    </ClInclude>
+    <ClInclude Include="Vote.h">
+      <Filter>Modules\Other\Vote</Filter>
+    </ClInclude>
+    <ClInclude Include="rsa.h">
+      <Filter>Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="AccurasyFix.h">
+      <Filter>Modules\Protection\AccurasyFix</Filter>
+    </ClInclude>
+    <ClInclude Include="LootSystem.h">
+      <Filter>Modules\Other\LootSystem</Filter>
+    </ClInclude>
+    <ClInclude Include="ElementsFix.h">
+      <Filter>Modules\Protection\ElementsFix</Filter>
+    </ClInclude>
+    <ClInclude Include="Export\SetItemEffect.h">
+      <Filter>RFHeader</Filter>
+    </ClInclude>
+    <ClInclude Include="SetItemEffectFix.h">
+      <Filter>Modules\Protection\SetItemEffectFix</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="memory.cpp">
+      <Filter>Memory</Filter>
+    </ClCompile>
+    <ClCompile Include="ArchonSystem.cpp">
+      <Filter>Modules\Other\ArchonSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="AuthoritySystem.cpp">
+      <Filter>Modules\Protection\AuthoritySystemFix</Filter>
+    </ClCompile>
+    <ClCompile Include="AnimusSystem.cpp">
+      <Filter>Modules\Other\AnimusSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="AssemblyInfo.cpp">
+      <Filter>Resource Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Stdafx.cpp">
+      <Filter>Resource Files</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Entry</Filter>
+    </ClCompile>
+    <ClCompile Include="TrapTurret.cpp">
+      <Filter>Modules\Protection\TrapTurretFix</Filter>
+    </ClCompile>
+    <ClCompile Include="CharCreation.cpp">
+      <Filter>Modules\Protection\CharCreationFix</Filter>
+    </ClCompile>
+    <ClCompile Include="Trade.cpp">
+      <Filter>Modules\Protection\TradeFix</Filter>
+    </ClCompile>
+    <ClCompile Include="PremFix.cpp">
+      <Filter>Modules\Protection\PremiumFix</Filter>
+    </ClCompile>
+    <ClCompile Include="FlyHackFix.cpp">
+      <Filter>Modules\Protection\FlyHackFix</Filter>
+    </ClCompile>
+    <ClCompile Include="AspdFix.cpp">
+      <Filter>Modules\Protection\AspdFix</Filter>
+    </ClCompile>
+    <ClCompile Include="ChatSystem.cpp">
+      <Filter>Modules\Other\ChatSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="EnchantSystem.cpp">
+      <Filter>Modules\Other\EnchantSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="DefenceSystem.cpp">
+      <Filter>Modules\Other\DefenceSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="GoldSystem.cpp">
+      <Filter>Modules\Other\GoldSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="PvPCapSystem.cpp">
+      <Filter>Modules\Other\PvPCapSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="ChatHelper.cpp">
+      <Filter>Modules\Other\ChatSystem\ChatHelper</Filter>
+    </ClCompile>
+    <ClCompile Include="protect.cpp">
+      <Filter>Protection</Filter>
+    </ClCompile>
+    <ClCompile Include="NPCBuffer.cpp">
+      <Filter>Modules\Other\NPCBuffer</Filter>
+    </ClCompile>
+    <ClCompile Include="Vote.cpp">
+      <Filter>Modules\Other\Vote</Filter>
+    </ClCompile>
+    <ClCompile Include="rsa.cpp">
+      <Filter>Memory</Filter>
+    </ClCompile>
+    <ClCompile Include="AccurasyFix.cpp">
+      <Filter>Modules\Protection\AccurasyFix</Filter>
+    </ClCompile>
+    <ClCompile Include="LootSystem.cpp">
+      <Filter>Modules\Other\LootSystem</Filter>
+    </ClCompile>
+    <ClCompile Include="ElementsFix.cpp">
+      <Filter>Modules\Protection\ElementsFix</Filter>
+    </ClCompile>
+    <ClCompile Include="SetItemEffect.cpp">
+      <Filter>Modules\Protection\SetItemEffectFix</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="app.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="app.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <MASM_x64 Include="ArchonSystem.asm">
+      <Filter>Modules\Other\ArchonSystem</Filter>
+    </MASM_x64>
+    <MASM_x64 Include="Enchant.asm">
+      <Filter>Modules\Other\EnchantSystem\EnchantAsm</Filter>
+    </MASM_x64>
+    <MASM_x64 Include="EnchantSave.asm">
+      <Filter>Modules\Other\EnchantSystem\EnchantAsm</Filter>
+    </MASM_x64>
+    <MASM_x64 Include="DefenceAsm.asm">
+      <Filter>Modules\Other\DefenceSystem</Filter>
+    </MASM_x64>
+    <MASM_x64 Include="HitRate.asm">
+      <Filter>Modules\Protection\AccurasyFix</Filter>
+    </MASM_x64>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Windows.inc">
+      <Filter>Entry</Filter>
+    </None>
+  </ItemGroup>
+</Project>
